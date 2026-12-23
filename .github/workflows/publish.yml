@@ -21,4 +21,4 @@ jobs:
           node-version: 26
       - run: npm ci
       - run: npm test
-      - run: npm publish
+      - run: npm stage publish
